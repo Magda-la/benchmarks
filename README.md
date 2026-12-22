@@ -1,3 +1,5 @@
+![Magdala Labs | Benchmarks](docs/assets/inclination.png)
+
 # Magdala Labs | Benchmarks
 
 These are synthetic correctness checks, not measurements of model accuracy or speed. Run the [examples](https://github.com/Magda-la/examples) first to build both projects. Clone this repository alongside `examples`, `flashpoint` and `tokenfoundry`. From the parent directory in Bash:
